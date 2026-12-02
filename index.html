@@ -53,6 +53,59 @@
       <section id="projects" class="section">
         <h2>Projects</h2>
         <div class="project-grid">
+          <article class="project-card">
+            <h3 class="project-card-title">Distilling Generative Models for Robust Optimisation - MEng Research Project</h3>
+            <p class="project-card-description">
+              Final-year project with Dr Vassilis Charitopoulos. Uncertainty sets learned by generative models like VAEs and normalising flows are hard to use inside an optimisation problem, so I'm distilling them into small ReLU networks that can be written as mixed-integer constraints and solved exactly. I built the PyTorch pipeline that trains the smaller networks and tests their worst-case error. ESCAPE abstract submitted. Code is private while the work is ongoing.
+            </p>
+            <div class="project-tags" aria-label="Project tags">
+              <span class="project-tag">PyTorch</span>
+              <span class="project-tag">Robust Optimisation</span>
+              <span class="project-tag">Generative Models</span>
+              <span class="project-tag">MILP</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-card-title">Simulation Tooling - Anglo American Internship 2026</h3>
+            <p class="project-card-description">
+              Summer internship on the SandLix heap-leach project. I built a configurable Python simulation sampling tool on Azure ML, which cut setting up a new simulation campaign from up to a day of code changes and review to a config edit. It's used by around 8 engineers and data scientists. I also introduced convergence testing to find the minimum grid and timestep resolution, where one trial ran about 1.7x faster while staying within 5% of converged values.
+            </p>
+            <div class="project-tags" aria-label="Project tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Azure ML</span>
+              <span class="project-tag">Simulation</span>
+              <span class="project-tag">Sensitivity Analysis</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-card-title">Impurity Mechanism Identification - PolyModels Hub Innovation Challenge</h3>
+            <p class="project-card-description">
+              Won 1st of 11 teams. Team of 4 working out which of 6 candidate kinetic mechanisms forms a genotoxic impurity. The team ruled out 4 using mass-balance bounds and AIC ranking. I checked our 90% prediction intervals on held-out runs (91% coverage), made the pipeline up to 5.3x faster, and designed and presented a 3-run lab campaign to separate the last 2 mechanisms using 37% of the material budget.
+            </p>
+            <div class="project-tags" aria-label="Project tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Uncertainty Quantification</span>
+              <span class="project-tag">Kinetic Modelling</span>
+              <span class="project-tag">Experimental Design</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <h3 class="project-card-title">F1 Data Tracker - Python Web App</h3>
+            <p class="project-card-description">
+              A Dash web app for exploring historical F1 results. I cleaned the source data into a normalised SQLite database, designed the app with UML and an MVC structure, and wrote 12 pytest tests covering all of the model classes. Built as UCL coursework, so the code is available on request.
+            </p>
+            <div class="project-tags" aria-label="Project tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Dash</span>
+              <span class="project-tag">Pandas</span>
+              <span class="project-tag">SQLite</span>
+              <span class="project-tag">pytest</span>
+            </div>
+          </article>
+
           <article
             class="project-card project-card--wide project-card--ecothon"
           >
